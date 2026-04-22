@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+
 
     <application
+        android:name=".ItunesSearchApp"
         android:label="ItunesSearch"
         android:theme="@style/Theme.Material3.DayNight"
         android:supportsRtl="true">

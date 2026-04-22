@@ -40,4 +40,6 @@ dependencies {
     implementation(project(":kmp"))
     implementation(libs.androidx.activity.compose)
     implementation(libs.material)
+    implementation(libs.koin.core)
+    implementation(libs.koin.android)
 }
